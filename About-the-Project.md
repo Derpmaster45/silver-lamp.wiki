@@ -1,0 +1,1 @@
+DH4 New Generation is a text based RPG, that originally started out as an RPG developed in RPG Maker MZ, this change was caused by RPG Maker MZ not having linux support out of the box, and proton compatibility is not very good. I plan on streaming this project development live on twitch, wednesday-Friday. 
