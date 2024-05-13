@@ -1,0 +1,1 @@
+The character creation function/method, will prompt for 2 things the class and the name of the character, setting all the properties to a default value. This function does not have any inputs it prompts for the class that the player may  want to be and sets the mana points according to what class they have selected
