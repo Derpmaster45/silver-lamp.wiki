@@ -1,0 +1,1 @@
+When you use enums in switch statements, Do not use STRINGS use the enum that you are wanting to call, or in this specific case the class of the enum you want to call
