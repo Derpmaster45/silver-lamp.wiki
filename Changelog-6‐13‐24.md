@@ -1,0 +1,4 @@
+- AI magic has been introduced (far from completion).
+- when player defends and takes damage, a message will be displayed telling the player how much damage they have received from the attack they defended against (still need to tweak it to take player defense points into account).
+
+1st Bulletpoint indicates that magic for the AI enemies has been introduced. I have no idea if it is possible to pull data from an enumeration to use in a switch statement with random number for the ai to select from, so all of the ai's magic attacks are hard coded to use a random number.Its not perfect but for now it works. I will work on it in the coming days
