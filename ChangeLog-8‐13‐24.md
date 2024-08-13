@@ -1,7 +1,8 @@
 - bat is deaing negative damage (universal problem for all player class types)
- -magic portion of battle system is not exiting the loop of magic selection so the enemy can attack
- -Mage magic system breaks and enters an infinite loop. (fixed)
-   FIXES
+-magic portion of battle system is not exiting the loop of magic selection so the enemy can attack
+-Mage magic system breaks and enters an infinite loop. (fixed)
+
+--FIXES
 
 -Steps i can take to fix the damage problem by changing the order of operations
 - Magic system
